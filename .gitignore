@@ -1,0 +1,7 @@
+*.pyc
+__pycache
+.DS_Store
+.git
+.venv/
+config.bat
+node_modules
